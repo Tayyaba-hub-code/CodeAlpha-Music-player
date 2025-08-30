@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Music Player</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+     <link rel="stylesheet" href="mp.css">
+ 
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Harmony Player</h1>
+            <p>Enjoy your favorite music</p>
+        </div>
+        
+        <div class="album-art">
+            <img src="b1.avif" alt="Album Art">
+        </div>
+        
+        <div class="song-info">
+            <h2 id="song-title">Blinding Lights</h2>
+            <p id="song-artist">The Weeknd</p>
+        </div>
+        
+        <div class="progress-container">
+            <div class="progress"></div>
+        </div>
+        
+        <div class="time-display">
+            <span id="current-time">0:00</span>
+            <span id="total-time">0:00</span>
+        </div>
+        
+        <div class="controls">
+            <button id="prev"><i class="fas fa-step-backward"></i></button>
+            <button id="play-pause" class="play-pause"><i class="fas fa-play"></i></button>
+            <button id="next"><i class="fas fa-step-forward"></i></button>
+        </div>
+        
+        <div class="volume-container">
+            <i class="fas fa-volume-up"></i>
+            <input type="range" class="volume-slider" id="volume" min="0" max="1" step="0.01" value="0.7">
+        </div>
+        
+        <div class="playlist">
+            <div class="playlist-item active">
+                <img src="b1.avif" alt="Song 1">
+                <div class="playlist-info">
+                    <h4>Blinding Lights</h4>
+                    <p>The Weeknd</p>
+                </div>
+                <i class="fas fa-play"></i>
+            </div>
+            
+            <div class="playlist-item">
+                <img src="b2.avif" alt="Song 2">
+                <div class="playlist-info">
+                    <h4>Dance Monkey</h4>
+                    <p>Tones and I</p>
+                </div>
+            </div>
+            
+            <div class="playlist-item">
+                <img src="b3.avif" alt="Song 3">
+                <div class="playlist-info">
+                    <h4>Shape of You</h4>
+                    <p>Ed Sheeran</p>
+                </div>
+            </div>
+            
+            <div class="playlist-item">
+                <img src="b4.avif" alt="Song 4">
+                <div class="playlist-info">
+                    <h4>Bad Guy</h4>
+                    <p>Billie Eilish</p>
+                </div>
+            </div>
+            
+            <div class="playlist-item">
+                <img src="b5.avif" alt="Song 5">
+                <div class="playlist-info">
+                    <h4>Uptown Funk</h4>
+                    <p>Mark Ronson ft. Bruno Mars</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Music Player &copy; 2023</p>
+        </div>
+    </div>
+
+    <audio id="audio-player"></audio>
+
+    <script src="mp.js">
+       
+    </script>
+</body>
+</html>
